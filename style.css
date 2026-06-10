@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif
+}
+
+html {
+    scroll-behavior: smooth
+}
+
+body {
+    background: #0f172a;
+    color: #fff
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #013e37;
+    color: #ffefb3;
+    position: sticky;
+    top: 0;
+    font-size: 2rem;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    box-shadow: 2px solid 20px #fbe311;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+    list-style: none
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #ffefb3;
+    font-size: large;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: #013e37;
+    padding: 20px
+}
+
+.hero-content h1 {
+    font-size: 3rem
+}
+
+.hero-content h2 {
+    margin: 15px 0
+}
+
+.hero-content p {
+    max-width: 600px;
+    margin: auto
+}
+
+.btn {
+    display: inline-block;
+    margin: 20px 10px;
+    padding: 12px 25px;
+    background: #fff;
+    color: #2563eb;
+    text-decoration: none;
+    border-radius: 30px
+}
+
+.secondary {
+    background: transparent;
+    color: #fff;
+    border: 2px solid #fff
+}
+
+section {
+    padding: 80px 8%
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 40px
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px
+}
+
+.card {
+    background-color: #321847;
+    color: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    transition: 0.3s
+}
+
+.card:hover {
+    transform: translateY(-8px)
+}
+
+#contact {
+    text-align: center
+}
+
+.socials {
+    font-size: 2rem;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 20px
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #1e293b
+}
+
+#about , #skills , #projects , #contact{
+    background-color: #ffefb3;
+    color: #013e37;
+}
+
+@media(max-width:768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center
+    }
+
+    .hero-content h1 {
+        font-size: 2.2rem
+    }
+
+    .hero-content h2 {
+        font-size: 1.2rem
+    }
+}
